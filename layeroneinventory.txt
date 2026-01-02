@@ -1,0 +1,17 @@
+# edit as needed. 
+esxi-1, otherGuest64, 10.0.0.51
+esxi-2, otherGuest64, 10.0.0.52
+esxi-3, otherGuest64, 10.0.0.53
+esxi-4, otherGuest64, 10.0.0.54
+esxi-10, otherGuest64, 10.0.0.110
+esxi-11, otherGuest64, 10.0.0.111
+esxi-12, otherGuest64, 10.0.1.112
+esx-01b, otherGuest64, 10.0.100.51
+esx-02b, otherGuest64, 10.0.100.52
+main console, Microsoft Windows Server 2019 (64-bit), 10.0.0.2
+manager, Ubuntu Linux (64-bit), 10.0.0.11
+stgb-01a, freebsd64Guest, 10.0.100.60
+vpodrouterhol, Debian GNU/Linux 10 (64 bit), 10.0.0.1
+vcsa-01b, other3xLinux64Guest, 10.0.100.22
+CB-01a, other3xLinux64Guest, 10.0.0.221
+
